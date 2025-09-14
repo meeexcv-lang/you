@@ -1,0 +1,184 @@
+body {
+  background: url(stars\ GIF.gif);
+  margin: 0;
+
+  font-family: "Press Start 2P";
+  color: white;
+  width: 9500px;
+  background-size: cover;
+  display: flex;
+
+  flex-direction: row;
+}
+.teachers,
+.quesgif {
+  filter: drop-shadow(0 0 20px rgb(122, 79, 177));
+}
+
+.heading {
+  font-size: 40px;
+  width: 1350px;
+  margin-left: 50px;
+  background-color: rgb(42, 0, 93);
+  box-shadow: 0 0 90px rgb(92, 39, 157);
+  padding: 10px;
+  text-align: center;
+  position: relative;
+  animation: pulse 5s infinite;
+  margin-top: 100px;
+}
+@keyframes pulse {
+  0% {
+    transform: scale(0.9);
+  }
+  50% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0.9);
+  }
+}
+.question {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin-top: 70px;
+}
+.main-container {
+  display: flex;
+  flex-direction: row;
+  margin-left: 300px;
+}
+.teachers {
+  width: 320px;
+  height: 310px;
+  position: absolute;
+  margin-top: -715px;
+  margin-left: 800px;
+}
+h1 {
+  font-size: 50px;
+  color: white;
+  font-size: 30px;
+  animation: glow 2s infinite;
+  margin-top: 60px;
+}
+.quesgif {
+  margin-top: 20px;
+}
+
+@keyframes glow {
+  0% {
+    text-shadow: 0 -40px rgb(255, 59, 15);
+  }
+  50% {
+    text-shadow: 0 0 40px rgb(174, 0, 255);
+  }
+  100% {
+    text-shadow: 0 40px cyan;
+  }
+}
+.photo {
+  width: 400px;
+  height: 800px;
+  margin-top: -10px;
+}
+.photo2 {
+  width: 600px;
+  margin-top: -70px;
+  position: relative;
+}
+.photo3 {
+  width: 300px;
+  height: 600px;
+  margin-top: 90px;
+  position: relative;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  filter: grayscale(1);
+  position: relative;
+}
+h2 {
+  margin-left: 130px;
+  position: absolute;
+  margin-top: 90px;
+  color: blueviolet;
+}
+.reason {
+  text-shadow: 0px 0px 40px #ff9e9e;
+  animation: glow 4s infinite;
+  opacity: 0;
+}
+
+.card:hover {
+  filter: drop-shadow(0 0 40px rgb(122, 79, 177));
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.card:hover .reason {
+  opacity: 1;
+}
+.level {
+  color: rgb(255, 0, 0);
+  font-size: 15px;
+}
+.choose {
+  font-size: 25px;
+  margin-top: -10px;
+  filter: drop-shadow(0 0 20px rgb(255, 2, 2));
+  transform: skew(-20deg);
+}
+input {
+  position: absolute;
+  margin-top: 100px;
+  margin-left: 100px;
+}
+h3 {
+  width: 1600px;
+  font-size: 30px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin-top: -500px;
+  margin-left: -200px;
+  filter: drop-shadow(0 0 40px rgb(181, 63, 255));
+}
+.normal {
+  padding: 20px;
+}
+.thirdcontainer {
+  display: flex;
+  flex-direction: column;
+  margin-top: 400px;
+  filter: drop-shadow(0 0 30px violet);
+  justify-content: center;
+  align-items: center;
+}
+.doggif {
+  width: 600px;
+  height: 300px;
+  margin-left: -100px;
+}
+.direction {
+  font-size: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -100px;
+  filter: drop-shadow(0 0 30px violet);
+  animation: pulse 3s infinite;
+  animation: glow 4s infinite;
+}
+.nikak {
+  width: 600px;
+  height: 600px;
+  margin-top: 100px;
+  margin-left: 100px;
+}
